@@ -1,0 +1,14 @@
+metric,value,unit
+synthetic_records,2880.0,records
+districts,24.0,fictional districts
+months,60.0,months
+total_fatalities,9051.0,simulated fatalities
+total_serious_injuries,36039.0,simulated serious injuries
+did_rate_change_percent,-26.826851030113662,percent
+did_ci_low_percent,-32.06532369958861,percent
+did_ci_high_percent,-21.184437436750482,percent
+did_p_value,1.703750135960516e-16,p-value
+anova_p_value,1.1329466638378868e-39,p-value
+random_forest_test_mae,1.389172645684663,fatalities per record
+random_forest_test_r2,0.4120106977941239,R-squared
+agency_conflicts_resolved,134.0,records
